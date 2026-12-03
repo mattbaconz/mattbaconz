@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/mbcz-wordmark.png" alt="mbcz" width="420" />
+<img src="assets/hero.svg" alt="matt@mbcz:~$ whoami. mbcz: software, games and Minecraft tools." width="600" />
 
 **Matt.** Minecraft plugins, tools for coding agents, small games.
 
