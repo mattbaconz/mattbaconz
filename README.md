@@ -1,17 +1,29 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mattbaconz/mattbaconz/master/assets/chroma-name.svg" alt="Matt" width="160" />
+<img src="assets/mbcz-wordmark.png" alt="mbcz" width="420" />
 
-<img src="https://readme-svg-typing-generator.vercel.app/api?lines=Developer+tools+for+coding+agents;Minecraft+plugins+for+Paper+%2F+Folia;Building+signal%2C+Phonton%2C+Pytxo&animation=rainbow&font=code&size=22&duration=4000&pause=1000&width=480&height=50&center=true&vCenter=true&repeat=true&background=00000000" alt="Typing animation" />
+**Matt.** Minecraft plugins, tools for coding agents, small games.
 
-<img src="https://raw.githubusercontent.com/mattbaconz/mattbaconz/master/assets/chroma-line.svg" alt="" width="480" />
-
----
-
-**Work** · [signal](https://github.com/mattbaconz/signal) · [kernel](https://github.com/mattbaconz/kernel) · [phonton-cli](https://github.com/phonton-dev/phonton-cli) · [IonAPI](https://github.com/mattbaconz/IonAPI) · [BetterSettings](https://github.com/mattbaconz/BetterSettings) · [Pytxo](https://github.com/Pytxo-dev/pytxo)
-
-**Orgs** · [phonton-dev](https://github.com/phonton-dev) · [Pytxo-dev](https://github.com/Pytxo-dev) · [prodv-dev](https://github.com/prodv-dev) · [horizon-mcs](https://github.com/horizon-mcs) · [shadowapi-dev](https://github.com/shadowapi-dev) · [mbcz-xyz](https://github.com/mbcz-xyz)
-
-[phonton.dev](https://phonton.dev)
+[mbcz.xyz](https://mbcz.xyz) · [YouTube](https://www.youtube.com/@mbaconz) · [X](https://x.com/mattbaconz)
 
 </div>
+
+### Minecraft
+
+- [jarsnitch](https://github.com/mattbaconz/jarsnitch): see what a plugin can do before you install it. [Try it in the browser](https://jarsnitch.mbaconz.workers.dev)
+- [PlugDev](https://github.com/mattbaconz/plugdev): build, boot, join and hot-reload plugins locally
+- [wplugins](https://github.com/mattbaconz/wplugins): WDoctor upgrade checks, WPlugins and WStacks for Paper/Folia SMPs
+- [BetterSettings](https://github.com/mattbaconz/BetterSettings): API-first player settings for Paper, Purpur and Folia
+
+Paid plugins (Stonkz, WorldEvents PRO and more) are on [BuiltByBit](https://builtbybit.com/members/mattbaconz.674814/). Free ones are on [Modrinth](https://modrinth.com/user/mattbaconz) and [SpigotMC](https://www.spigotmc.org/members/mattbaconz.2410113/).
+
+### Coding agents
+
+- [sloplint](https://github.com/mattbaconz/sloplint): lints the tells of AI-generated code. [sloplint.xyz](https://sloplint.xyz)
+- [signal](https://github.com/mattbaconz/signal): agent skills for terse output and git workflow
+- [jevto](https://github.com/mattbaconz/jevto): selects which command output your coding agent sees, with exact local recall. [jevto.xyz](https://jevto.xyz)
+- [session-reel](https://github.com/mattbaconz/session-reel): turns a Claude Code session into an MP4 replay
+
+### Games
+
+Co-op horror and comedy on [itch.io](https://mbcz.itch.io): OUT OF ORDER, Grandma's Just Sleeping, Leave At Door.
