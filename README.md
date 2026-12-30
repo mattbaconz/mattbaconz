@@ -19,6 +19,7 @@ Paid plugins (Stonkz, WorldEvents PRO and more) are on [BuiltByBit](https://buil
 
 ### Coding agents
 
+- [Veyset](https://veyset.com/combine#files) lets you pick edits from two versions of a file. Try it on your own code without uploading it.
 - [sloplint](https://github.com/mattbaconz/sloplint): lints the tells of AI-generated code. [sloplint.xyz](https://sloplint.xyz)
 - [signal](https://github.com/mattbaconz/signal): agent skills for terse output and git workflow
 - [jevto](https://github.com/mattbaconz/jevto): selects which command output your coding agent sees, with exact local recall. [jevto.xyz](https://jevto.xyz)
