@@ -10,6 +10,8 @@
 
 ### Minecraft
 
+**Commissions are open:** custom plugins, fixes, economy SMP setups and spawns, from $25 on [Fiverr](https://www.fiverr.com/mattbaconz).
+
 - [jarsnitch](https://github.com/mattbaconz/jarsnitch): see what a plugin can do before you install it. [Try it in the browser](https://jarsnitch.mbaconz.workers.dev)
 - [PlugDev](https://github.com/mattbaconz/plugdev): build, boot, join and hot-reload plugins locally
 - [wplugins](https://github.com/mattbaconz/wplugins): WDoctor upgrade checks, WPlugins and WStacks for Paper/Folia SMPs
